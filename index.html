@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #ff4d6d, #ff99ac);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: white;
+    }
+    .login-box {
+      background: rgba(255,255,255,0.2);
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(255,0,85,0.5);
+    }
+    input {
+      display: block;
+      margin: 15px auto;
+      padding: 10px;
+      border-radius: 8px;
+      border: 2px solid #ff4d6d;
+      text-align: center;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #ff1a4d;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <h2>Aakash Patil please login here 💖</h2>
+    <input type="text" id="username" placeholder="Enter your name baby">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="error" style="color:yellow; font-weight:bold;"></p>
+  </div>
+
+  <script>
+    function login() {
+      let username = document.getElementById("username").value.trim();
+      let password = document.getElementById("password").value.trim();
+
+      if (username === "Aakash Patil" && password === "pihu") {
+        window.location.href = "love.html"; // Go to love page
+      } else {
+        document.getElementById("error").innerText = "Wrong login! Try again ❤️";
+      }
+    }
+  </script>
+</body>
+</html>
